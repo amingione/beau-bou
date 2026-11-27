@@ -39,7 +39,16 @@ Thumbs.db
 _to_delete/
 /dist/
 
-# Too large for the Shopify GitHub sync (50 MB branch limit); kept in the work folder instead
-docs/Contract/*.heic
-docs/client-portal/Be-YOU-tiful_Website_Booklet.pdf
-docs/client-portal/Be-YOU-tiful_Homepage_Preview*.pdf
+# No binaries under docs/: the Shopify GitHub theme sync fails above 50 MB.
+# Originals live in ~/LocalStorm/Work/Be-YOU-tiful Boutique/ (repo-archive/ mirrors the
+# old docs/ paths) and are symlinked back here so docs HTML and scripts still resolve.
+docs/**/*.png
+docs/**/*.jpg
+docs/**/*.jpeg
+docs/**/*.webp
+docs/**/*.gif
+docs/**/*.pdf
+docs/**/*.docx
+docs/**/*.zip
+docs/**/*.heic
+/docs/images/Be-YOU-tiful Boutique

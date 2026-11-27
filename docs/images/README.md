@@ -11,3 +11,7 @@
 Why placeholders and not stock: Facebook and Google CDNs can't be fetched from the build environment, and stock would misrepresent the shop. The placeholder set is deliberately editorial (linen ground, hairline frame, badge, Playfair label) so the preview reads finished, and every one is labeled so nobody mistakes it for a final.
 
 Slot sizes: hero 2400×1000 · tiles 1200×1380 (theme ratio 1/1.15) · portraits 1200×1500 · collection banners 2400×800 · products 1200×1500.
+
+## Where the image files are (November 26, 2026)
+
+Binary files (`.png`, `.jpg`, `.webp`, `.gif`, `.pdf`, `.docx`, `.zip`) are no longer tracked anywhere under `docs/`, because the Shopify GitHub theme sync fails above 50 MB. The originals live in `~/LocalStorm/Work/Be-YOU-tiful Boutique/repo-archive/` (mirroring the old `docs/` paths) or, where a copy already existed, elsewhere in that Work folder. Every old path is a git-ignored symlink, so the files inside `placeholders/`, `_review/` and `looks-next/` and the client-portal and meeting images still open locally. `.gitignore` blocks new binaries under `docs/`; put them in the Work folder and link them in the same way.
